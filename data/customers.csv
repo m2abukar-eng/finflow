@@ -1,0 +1,101 @@
+customer_id,customer_name,email,city
+CUST001,Customer 1,customer1@example.com,Toronto
+CUST002,Customer 2,customer2@example.com,Richmond Hill
+CUST003,Customer 3,customer3@example.com,Markham
+CUST004,Customer 4,customer4@example.com,Vaughan
+CUST005,Customer 5,customer5@example.com,Vaughan
+CUST006,Customer 6,customer6@example.com,Brampton
+CUST007,Customer 7,customer7@example.com,Richmond Hill
+CUST008,Customer 8,customer8@example.com,Mississauga
+CUST009,Customer 9,customer9@example.com,Richmond Hill
+CUST010,Customer 10,customer10@example.com,Toronto
+CUST011,Customer 11,customer11@example.com,Toronto
+CUST012,Customer 12,customer12@example.com,Richmond Hill
+CUST013,Customer 13,customer13@example.com,Markham
+CUST014,Customer 14,customer14@example.com,Brampton
+CUST015,Customer 15,customer15@example.com,Markham
+CUST016,Customer 16,customer16@example.com,Toronto
+CUST017,Customer 17,customer17@example.com,Vaughan
+CUST018,Customer 18,customer18@example.com,Vaughan
+CUST019,Customer 19,customer19@example.com,Brampton
+CUST020,Customer 20,customer20@example.com,Vaughan
+CUST021,Customer 21,customer21@example.com,Richmond Hill
+CUST022,Customer 22,customer22@example.com,Markham
+CUST023,Customer 23,customer23@example.com,Markham
+CUST024,Customer 24,customer24@example.com,Markham
+CUST025,Customer 25,customer25@example.com,Brampton
+CUST026,Customer 26,customer26@example.com,Toronto
+CUST027,Customer 27,customer27@example.com,Toronto
+CUST028,Customer 28,customer28@example.com,Brampton
+CUST029,Customer 29,customer29@example.com,Vaughan
+CUST030,Customer 30,customer30@example.com,Mississauga
+CUST031,Customer 31,customer31@example.com,Richmond Hill
+CUST032,Customer 32,customer32@example.com,Vaughan
+CUST033,Customer 33,customer33@example.com,Markham
+CUST034,Customer 34,customer34@example.com,Toronto
+CUST035,Customer 35,customer35@example.com,Toronto
+CUST036,Customer 36,customer36@example.com,Markham
+CUST037,Customer 37,customer37@example.com,Brampton
+CUST038,Customer 38,customer38@example.com,Markham
+CUST039,Customer 39,customer39@example.com,Vaughan
+CUST040,Customer 40,customer40@example.com,Vaughan
+CUST041,Customer 41,customer41@example.com,Markham
+CUST042,Customer 42,customer42@example.com,Toronto
+CUST043,Customer 43,customer43@example.com,Toronto
+CUST044,Customer 44,customer44@example.com,Mississauga
+CUST045,Customer 45,customer45@example.com,Brampton
+CUST046,Customer 46,customer46@example.com,Vaughan
+CUST047,Customer 47,customer47@example.com,Brampton
+CUST048,Customer 48,customer48@example.com,Toronto
+CUST049,Customer 49,customer49@example.com,Vaughan
+CUST050,Customer 50,customer50@example.com,Vaughan
+CUST051,Customer 51,customer51@example.com,Vaughan
+CUST052,Customer 52,customer52@example.com,Vaughan
+CUST053,Customer 53,customer53@example.com,Toronto
+CUST054,Customer 54,customer54@example.com,Mississauga
+CUST055,Customer 55,customer55@example.com,Toronto
+CUST056,Customer 56,customer56@example.com,Brampton
+CUST057,Customer 57,customer57@example.com,Markham
+CUST058,Customer 58,customer58@example.com,Mississauga
+CUST059,Customer 59,customer59@example.com,Toronto
+CUST060,Customer 60,customer60@example.com,Mississauga
+CUST061,Customer 61,customer61@example.com,Brampton
+CUST062,Customer 62,customer62@example.com,Vaughan
+CUST063,Customer 63,customer63@example.com,Toronto
+CUST064,Customer 64,customer64@example.com,Vaughan
+CUST065,Customer 65,customer65@example.com,Mississauga
+CUST066,Customer 66,customer66@example.com,Markham
+CUST067,Customer 67,customer67@example.com,Mississauga
+CUST068,Customer 68,customer68@example.com,Richmond Hill
+CUST069,Customer 69,customer69@example.com,Vaughan
+CUST070,Customer 70,customer70@example.com,Vaughan
+CUST071,Customer 71,customer71@example.com,Markham
+CUST072,Customer 72,customer72@example.com,Brampton
+CUST073,Customer 73,customer73@example.com,Vaughan
+CUST074,Customer 74,customer74@example.com,Brampton
+CUST075,Customer 75,customer75@example.com,Mississauga
+CUST076,Customer 76,customer76@example.com,Vaughan
+CUST077,Customer 77,customer77@example.com,Richmond Hill
+CUST078,Customer 78,customer78@example.com,Brampton
+CUST079,Customer 79,customer79@example.com,Richmond Hill
+CUST080,Customer 80,customer80@example.com,Markham
+CUST081,Customer 81,customer81@example.com,Richmond Hill
+CUST082,Customer 82,customer82@example.com,Mississauga
+CUST083,Customer 83,customer83@example.com,Toronto
+CUST084,Customer 84,customer84@example.com,Mississauga
+CUST085,Customer 85,customer85@example.com,Markham
+CUST086,Customer 86,customer86@example.com,Markham
+CUST087,Customer 87,customer87@example.com,Markham
+CUST088,Customer 88,customer88@example.com,Brampton
+CUST089,Customer 89,customer89@example.com,Richmond Hill
+CUST090,Customer 90,customer90@example.com,Toronto
+CUST091,Customer 91,customer91@example.com,Markham
+CUST092,Customer 92,customer92@example.com,Brampton
+CUST093,Customer 93,customer93@example.com,Brampton
+CUST094,Customer 94,customer94@example.com,Mississauga
+CUST095,Customer 95,customer95@example.com,Markham
+CUST096,Customer 96,customer96@example.com,Mississauga
+CUST097,Customer 97,customer97@example.com,Brampton
+CUST098,Customer 98,customer98@example.com,Toronto
+CUST099,Customer 99,customer99@example.com,Brampton
+CUST100,Customer 100,customer100@example.com,Mississauga
