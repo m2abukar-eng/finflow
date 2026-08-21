@@ -37,6 +37,12 @@ with open("data/transactions.csv", "r", newline="") as file:
                         category,
                         transaction_timestamp
                     ) VALUES (%s, %s, %s, %s, %s, %s)
+                    ON CONFLICT (transaction_id) DO UPDATE SET
+                        customer_id = EXCLUDED.customer_id,
+                        amount = EXCLUDED.amount,
+                        merchant = EXCLUDED.merchant,
+                        category = EXCLUDED.category,
+                        transaction_timestamp = EXCLUDED.transaction_timestamp
                     """,
                     (
                         transaction["transaction_id"],

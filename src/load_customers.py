@@ -33,6 +33,10 @@ with open("data/customers.csv", "r", newline="") as file:
                     city
                 )
                 VALUES (%s, %s, %s, %s)
+                ON CONFLICT (customer_id) DO UPDATE SET
+                    customer_name = EXCLUDED.customer_name,
+                    email = EXCLUDED.email,
+                    city = EXCLUDED.city
                 """,
                 (
                     customer["customer_id"],
